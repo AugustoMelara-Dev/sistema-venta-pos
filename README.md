@@ -1,6 +1,6 @@
 # Sistema de Venta — descargas
 
-Aquí se publican los instaladores del **Sistema de Venta** (punto de venta para Honduras). Este repositorio no tiene el código del programa, solo las versiones listas para instalar.
+Aquí se publican los instaladores del **Sistema de Venta** (punto de venta para Honduras). Este repositorio solo tiene las versiones listas para instalar. El código está en [sistema-venta](https://github.com/AugustoMelara-Dev/sistema-venta).
 
 ## Instalar
 
@@ -27,4 +27,4 @@ Qué se conecta a internet y cómo apagarlo: [privacidad.txt](privacidad.txt).
 
 ## Licencia
 
-Software propietario. Copyright (c) 2026 Augusto Melara. Todos los derechos reservados. Vea [LICENSE](LICENSE).
+Código abierto con licencia MIT. Copyright (c) 2026 Augusto Melara. Vea [LICENSE](LICENSE).
